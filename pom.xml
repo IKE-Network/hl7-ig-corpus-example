@@ -41,7 +41,7 @@
     <parent>
         <groupId>network.ike.platform</groupId>
         <artifactId>ike-parent</artifactId>
-        <version>223</version>
+        <version>231</version>
         <relativePath/>
     </parent>
 
