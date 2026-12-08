@@ -4,7 +4,6 @@
 :toclevels: 2
 :sectnums:
 :sectnumlevels: 2
-:source-highlighter: rouge
 :icons: font
 :author: IKE Network
 
