@@ -103,6 +103,9 @@
              IKE-Network/ike-issues#545, #546. Distinguishes worked
              examples from foundation (sentry-green) under ike.network. -->
         <ike.site.deployment>ike-network-example</ike.site.deployment>
+        <!-- The fleet builds on JDK 27, and ike-parent turns preview features on,
+             which compile only for the matching release; so this targets Java 27. -->
+        <java.version>27</java.version>
     </properties>
 
     <subprojects>
